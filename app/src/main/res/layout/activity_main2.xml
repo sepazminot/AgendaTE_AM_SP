@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2">
+
+    <Button
+        android:id="@+id/btnrealizado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="31dp"
+        android:layout_marginBottom="25dp"
+        android:onClick="cmdReadRealizado_onClick"
+        android:text="Realizado"
+        app:layout_constraintBottom_toTopOf="@+id/recycler_tareas"
+        app:layout_constraintStart_toEndOf="@+id/btnejecucion"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnejecucion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="31dp"
+        android:layout_marginBottom="25dp"
+        android:onClick="cmdReadEjecucion_onClick"
+        android:text="En ejecución"
+        app:layout_constraintBottom_toTopOf="@+id/recycler_tareas"
+        app:layout_constraintStart_toEndOf="@+id/btnpendiente"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnpendiente"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="27dp"
+        android:layout_marginTop="31dp"
+        android:layout_marginBottom="25dp"
+        android:onClick="cmdReadPendiente_onClick"
+        android:text="Pendiente"
+        app:layout_constraintBottom_toTopOf="@+id/recycler_tareas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_tareas"
+        android:layout_width="406dp"
+        android:layout_height="557dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="104dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnvolver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="161dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="16dp"
+        android:onClick="cmdVolver_onClick"
+        android:text="Volver"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/recycler_tareas" />
+</androidx.constraintlayout.widget.ConstraintLayout>
